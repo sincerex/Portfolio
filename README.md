@@ -1,0 +1,2 @@
+# Unique Cole — Portfolio
+Open index.html locally or upload index.html, style.css and script.js to the root of a GitHub Pages repository. Enable Pages under Settings > Pages > Deploy from a branch > main / root. No build step needed. The monogram is a placeholder for a headshot. Project links currently point to the GitHub profile rather than unverified individual repositories. Review project descriptions and education title before publishing. The education roadmap is based on the supplied syllabus, not a transcript.
